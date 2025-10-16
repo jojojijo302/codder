@@ -1,0 +1,81 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+/* HEADER */
+header {
+  margin-top: 40px;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+header p {
+    padding-top: 50px;
+  font-size: 14px;
+  color: #555;
+  max-width: 260px;
+  margin: 0 auto;
+}
+main{
+    margin-top: 112px;
+    display: flex;
+    flex-direction: column;
+}
+/* Get Started Button */
+main button {
+  margin: 30px 0;
+  background-color: #007BFF;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  margin-bottom: 100px;
+}
+main button a{
+  color: #fff;
+  font-size: 20px;
+}
+
+main button:hover {
+  background-color: #0056b3;
+}
+    
+/* Vector Images */
+img {
+  max-width: 100%;
+  height: auto;
+margin-bottom: 50px;
+}
+
+/* Main Image */
+main img {
+  margin-bottom: 20px;
+}
+
+/* Footer Image */
+footer img {
+  width: 100%;
+  position: relative;
+  bottom: 0;
+}
